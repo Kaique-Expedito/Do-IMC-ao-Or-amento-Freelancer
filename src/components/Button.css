@@ -1,0 +1,42 @@
+button {
+    text-transform: uppercase;
+    padding: 1rem 1.5rem;
+    background: linear-gradient(135deg, #F44236, #ff6a5f);
+    border: none;
+    color: white;
+    cursor: pointer;
+    flex: 1;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(244, 66, 54, 0.25);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 1;
+    box-shadow: 0 6px 18px rgba(244, 66, 54, 0.35);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Botão Limpar */
+
+#clear-btn {
+    background: linear-gradient(135deg, #555, #777);
+    box-shadow: none;
+}
+
+/* Botão Voltar */
+
+#back-btn {
+    background: linear-gradient(135deg, #3a5bdb, #5d7dff);
+    flex: 0;
+    padding: 0.9rem 2rem;
+    margin-top: 1rem;
+    box-shadow: 0 4px 12px rgba(58, 91, 219, 0.3);
+}
